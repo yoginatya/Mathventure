@@ -139,34 +139,34 @@ $(function () {
       topic: 'Pembagian',
       questions: [
         {
-          scene: 'Pangkalan Roket',
-          title: 'Roket-roket di pangkalan kehabisan bahan bakar.',
-          story: 'Ada 6 tabung bahan bakar yang harus dibagi rata ke 2 roket. Berapa tabung bahan bakar untuk setiap roket?',
-          nums: [6, 2], op: '/', options: [2, 3, 4], answer: 1
+          scene: 'Baterai Roket Meluncur',
+          title: 'Roket butuh pengisian daya merata di setiap mesinnya.',
+          story: 'Kamu punya 8 baterai energi untuk dipasang ke 2 mesin roket secara sama banyak. Berapa baterai untuk setiap mesin?',
+          nums: [8, 2], op: '/', options: [3, 4, 5], answer: 1
         },
         {
-          scene: 'Alien Pembagi Bintang',
-          title: 'Tiga alien ramah ingin berbagi bintang kecil.',
-          story: 'Ada 12 bintang kecil yang dibagi sama banyak untuk 3 alien. Berapa bintang yang diterima setiap alien?',
-          nums: [12, 3], op: '/', options: [4, 9, 15], answer: 0
+          scene: 'Alien Penjaga Satelit',
+          title: 'Tiga alien ramah meminta pembagian kristal bahan bakar.',
+          story: 'Bagikan 15 kristal biru kepada 3 alien penjaga secara adil. Berapa kristal yang diterima setiap alien?',
+          nums: [15, 3], op: '/', options: [5, 6, 3], answer: 0
         },
         {
-          scene: 'Hujan Meteor',
-          title: 'Meteor jatuh dan membawa kristal energi.',
-          story: 'Kamu mengumpulkan 20 kristal energi. Kristal itu dibagi rata ke 4 pesawat. Berapa kristal untuk setiap pesawat?',
-          nums: [20, 4], op: '/', options: [3, 4, 5], answer: 2
+          scene: 'Stasiun Luar Angkasa',
+          title: 'Astronot menyimpan tabung oksigen ke dalam loker penyimpanan.',
+          story: 'Masukkan 20 tabung oksigen ke dalam 5 loker secara sama banyak. Berapa isi tabung oksigen di setiap loker?',
+          nums: [20, 5], op: '/', options: [3, 5, 4], answer: 2
         },
         {
-          scene: 'Stasiun Oksigen',
-          title: 'Stasiun luar angkasa harus berbagi oksigen.',
-          story: 'Stasiun punya 40 tabung oksigen. Tabung itu dibagi rata ke 2 astronot, lalu setiap astronot membaginya untuk 5 hari. Berapa tabung oksigen per hari untuk satu astronot?',
-          nums: [40, 2, 5], op: '/', options: [4, 8, 20], answer: 0
+          scene: 'Gerbang Portal Galaksi',
+          title: 'Portal butuh kode pembagian energi agar terbuka stabil.',
+          story: 'Salurkan 28 unit cahaya ke 4 pilar portal secara merata. Berapa unit cahaya yang diterima setiap pilar?',
+          nums: [28, 4], op: '/', options: [6, 7, 8], answer: 1
         },
         {
-          scene: 'Boss: Pesawat Induk Alien', boss: true,
-          title: 'Pesawat induk menjaga gerbang menuju galaksi berikutnya.',
-          story: 'Pesawat induk punya 24 kristal. Kristal itu dibagi rata ke 4 roket kecil, lalu setiap roket mendapat tambahan 3 kristal. Berapa kristal di setiap roket sekarang?',
-          parts: [24, '/', 4, '+', 3], options: [6, 9, 27], answer: 1
+          scene: 'Boss: Robot Raksasa Galaksi', boss: true,
+          title: 'Robot penjaga galaksi menantang pemain melumpuhkan inti energinya.',
+          story: 'Robot raksasa punya 36 inti energi yang tersebar rata di 6 perisainya. Hancurkan 1 perisai untuk melemahkannya! Berapa inti energi di 1 perisai?',
+          nums: [36, 6], op: '/', options: [4, 5, 6], answer: 2
         }
       ]
     }
