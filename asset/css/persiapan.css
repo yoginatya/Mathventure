@@ -163,7 +163,7 @@
   color: #9aa3ad;
 }
 
-.prep-form.has-error .prep-input {
+.prep-input.is-error {
   border-color: #e0523a;
   box-shadow: 0 0 0 4px rgba(224, 82, 58, 0.14);
 }
@@ -198,7 +198,8 @@
   font-size: 10px;
   color: var(--muted);
 }
-.prep-form.has-error .prep-hint {
+
+.prep-hint.is-error {
   color: #e0523a;
   font-weight: 700;
 }
